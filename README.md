@@ -1,1 +1,1 @@
-# Hosts Validator
+Repository pentru laboratorul ITBI.
